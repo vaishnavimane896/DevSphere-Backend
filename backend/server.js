@@ -15,7 +15,7 @@ const rawOrigins = [
   'http://localhost:5173',
   'http://localhost:5174',
   'http://localhost:3000',
-  'https://devsphare2.netlify.app',
+  'https://mydevsphere1.netlify.app',
   process.env.FRONTEND_URL,
 ];
 
